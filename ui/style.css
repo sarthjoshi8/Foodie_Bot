@@ -1,0 +1,10 @@
+body{ font-family: Arial, sans-serif; background:#f7f7f9; color:#222 }
+.container{ max-width:760px; margin:30px auto; background:#fff; padding:18px; border-radius:8px; box-shadow:0 6px 20px rgba(0,0,0,0.06)}
+.chat{ height:300px; overflow:auto; border:1px solid #eee; padding:10px; margin-bottom:10px; background:#fafafa }
+.msg{ margin:8px 0; }
+.msg.user{ text-align:right }
+.controls{ display:flex; gap:8px }
+.controls input{ flex:1; padding:10px; border-radius:6px; border:1px solid #ddd }
+.controls button{ padding:10px 14px; border-radius:6px; border:none; background:#ff5a5f; color:white; cursor:pointer }
+#recommendations{ margin-top:12px }
+.product{ border:1px solid #eee; padding:8px; margin:6px 0; border-radius:6px }

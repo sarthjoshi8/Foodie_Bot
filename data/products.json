@@ -1,0 +1,2936 @@
+[
+  {
+    "product_id": "FF001",
+    "name": "Citrus Fusion Pizza",
+    "category": "Pizza",
+    "description": "A fusion wrap inspired by citrus flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "dough",
+      "cheese",
+      "sauce",
+      "toppings"
+    ],
+    "price": 13.94,
+    "calories": 1109,
+    "prep_time": "7 mins",
+    "dietary_tags": [
+      "low_carb"
+    ],
+    "mood_tags": [
+      "indulgent",
+      "healthy"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 69,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Citrus Fusion Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF002",
+    "name": "Crispy Tandoori Wings",
+    "category": "Fried Chicken",
+    "description": "A crispy salad inspired by tandoori flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 3.61,
+    "calories": 1169,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "sweet",
+      "healthy"
+    ],
+    "allergens": [],
+    "popularity_score": 54,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Crispy Tandoori Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF003",
+    "name": "Jalape\u00f1o Buttery Tacos",
+    "category": "Tacos & Wraps",
+    "description": "A buttery tacos inspired by jalape\u00f1o flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 15.85,
+    "calories": 1003,
+    "prep_time": "7 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "adventurous",
+      "light"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 44,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Jalape\u00f1o Buttery Tacos on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF004",
+    "name": "Crispy Truffle Pizza",
+    "category": "Sides & Appetizers",
+    "description": "A crispy pizza inspired by truffle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 3.74,
+    "calories": 184,
+    "prep_time": "5-22 mins",
+    "dietary_tags": [
+      "vegan"
+    ],
+    "mood_tags": [
+      "adventurous",
+      "light"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 46,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 4,
+    "image_prompt": "Crispy Truffle Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF005",
+    "name": "BBQ Smoky Shake",
+    "category": "Beverages",
+    "description": "A smoky wrap inspired by bbq flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base_liquid",
+      "flavor",
+      "sweetener"
+    ],
+    "price": 6.56,
+    "calories": 979,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "adventurous",
+      "comfort"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 45,
+    "chef_special": true,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "BBQ Smoky Shake on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF006",
+    "name": "Mango Herby Brownie",
+    "category": "Desserts",
+    "description": "A herby pancake inspired by mango flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "flour_or_base",
+      "sweetener",
+      "topping"
+    ],
+    "price": 6.83,
+    "calories": 974,
+    "prep_time": "9-28 mins",
+    "dietary_tags": [
+      "contains_soy"
+    ],
+    "mood_tags": [
+      "light",
+      "healthy"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 98,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Mango Herby Brownie on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF007",
+    "name": "Dragon Crunchy Bowl",
+    "category": "Salads & Healthy Options",
+    "description": "A crunchy bowl inspired by dragon flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 7.94,
+    "calories": 136,
+    "prep_time": "12 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "brunch",
+      "party"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 62,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Dragon Crunchy Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF008",
+    "name": "Mango Classic Pancake Stack",
+    "category": "Breakfast",
+    "description": "A classic bowl inspired by mango flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 9.26,
+    "calories": 748,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "healthy",
+      "brunch"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 96,
+    "chef_special": true,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Mango Classic Pancake Stack on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF009",
+    "name": "Spicy BBQ Donut",
+    "category": "Limited Time Specials",
+    "description": "A spicy donut inspired by bbq flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 14.21,
+    "calories": 592,
+    "prep_time": "7-19 mins",
+    "dietary_tags": [
+      "gluten_free"
+    ],
+    "mood_tags": [
+      "adventurous",
+      "sweet"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 78,
+    "chef_special": true,
+    "limited_time": false,
+    "spice_level": 7,
+    "image_prompt": "Spicy BBQ Donut on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF010",
+    "name": "Sweet Mango Bowl",
+    "category": "Burgers",
+    "description": "A sweet bowl inspired by mango flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 4.83,
+    "calories": 273,
+    "prep_time": "9 mins",
+    "dietary_tags": [
+      "contains_soy"
+    ],
+    "mood_tags": [
+      "sweet",
+      "healthy"
+    ],
+    "allergens": [],
+    "popularity_score": 63,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Sweet Mango Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF011",
+    "name": "BBQ Smoky Pizza",
+    "category": "Pizza",
+    "description": "A smoky wrap inspired by bbq flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "dough",
+      "cheese",
+      "sauce",
+      "toppings"
+    ],
+    "price": 7.22,
+    "calories": 1185,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "comfort",
+      "spicy"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 98,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 8,
+    "image_prompt": "BBQ Smoky Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF012",
+    "name": "Tangy BBQ Wings",
+    "category": "Fried Chicken",
+    "description": "A tangy cookie inspired by bbq flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 14.61,
+    "calories": 299,
+    "prep_time": "14-26 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "light",
+      "refreshing"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 76,
+    "chef_special": false,
+    "limited_time": true,
+    "spice_level": 5,
+    "image_prompt": "Tangy BBQ Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF013",
+    "name": "Caramel Herby Tacos",
+    "category": "Tacos & Wraps",
+    "description": "A herby tacos inspired by caramel flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 10.8,
+    "calories": 880,
+    "prep_time": "12 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "healthy",
+      "brunch"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 45,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Caramel Herby Tacos on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF014",
+    "name": "Cheesy Chipotle Bagel",
+    "category": "Sides & Appetizers",
+    "description": "A cheesy bagel inspired by chipotle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 16.87,
+    "calories": 518,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "light",
+      "refreshing"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 40,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 0,
+    "image_prompt": "Cheesy Chipotle Bagel on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF015",
+    "name": "Garlic Cooler",
+    "category": "Beverages",
+    "description": "A fusion fries inspired by garlic flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base_liquid",
+      "flavor",
+      "sweetener"
+    ],
+    "price": 8.75,
+    "calories": 134,
+    "prep_time": "12 mins",
+    "dietary_tags": [
+      "gluten_free"
+    ],
+    "mood_tags": [
+      "party",
+      "indulgent"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 43,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 7,
+    "image_prompt": "Garlic Cooler on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF016",
+    "name": "Truffle Velvety Cookie",
+    "category": "Desserts",
+    "description": "A velvety fries inspired by truffle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "flour_or_base",
+      "sweetener",
+      "topping"
+    ],
+    "price": 6.81,
+    "calories": 388,
+    "prep_time": "11 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "light",
+      "sweet"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 89,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Truffle Velvety Cookie on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF017",
+    "name": "Jalape\u00f1o Sweet Bowl",
+    "category": "Salads & Healthy Options",
+    "description": "A sweet tacos inspired by jalape\u00f1o flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 15.45,
+    "calories": 732,
+    "prep_time": "8 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "indulgent",
+      "adventurous"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 62,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 8,
+    "image_prompt": "Jalape\u00f1o Sweet Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF018",
+    "name": "Dragon Crunchy Pancake Stack",
+    "category": "Breakfast",
+    "description": "A crunchy burger inspired by dragon flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 16.23,
+    "calories": 896,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "comfort",
+      "spicy"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 75,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 5,
+    "image_prompt": "Dragon Crunchy Pancake Stack on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF019",
+    "name": "Honey-Glazed Truffle Pizza",
+    "category": "Limited Time Specials",
+    "description": "A honey-glazed pizza inspired by truffle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 17.15,
+    "calories": 331,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "gluten_free"
+    ],
+    "mood_tags": [
+      "comfort",
+      "spicy"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 60,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 5,
+    "image_prompt": "Honey-Glazed Truffle Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF020",
+    "name": "Zesty Chipotle Bagel",
+    "category": "Burgers",
+    "description": "A zesty bagel inspired by chipotle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 17.94,
+    "calories": 278,
+    "prep_time": "12 mins",
+    "dietary_tags": [
+      "vegan"
+    ],
+    "mood_tags": [
+      "light",
+      "adventurous"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 48,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 8,
+    "image_prompt": "Zesty Chipotle Bagel on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF021",
+    "name": "Korean Tangy Pizza",
+    "category": "Pizza",
+    "description": "A tangy pancake inspired by korean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "dough",
+      "cheese",
+      "sauce",
+      "toppings"
+    ],
+    "price": 16.4,
+    "calories": 863,
+    "prep_time": "7-21 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "refreshing",
+      "indulgent"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 62,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 5,
+    "image_prompt": "Korean Tangy Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF022",
+    "name": "Classic Citrus Wings",
+    "category": "Fried Chicken",
+    "description": "A classic bowl inspired by citrus flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 8.31,
+    "calories": 438,
+    "prep_time": "9 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "brunch",
+      "adventurous"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 91,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Classic Citrus Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF023",
+    "name": "Dragon Spicy Tacos",
+    "category": "Tacos & Wraps",
+    "description": "A spicy donut inspired by dragon flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 6.81,
+    "calories": 120,
+    "prep_time": "11 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "adventurous",
+      "light"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 73,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Dragon Spicy Tacos on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF024",
+    "name": "Crunchy Garlic Fries",
+    "category": "Sides & Appetizers",
+    "description": "A crunchy fries inspired by garlic flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 7.07,
+    "calories": 895,
+    "prep_time": "11-21 mins",
+    "dietary_tags": [
+      "high_protein"
+    ],
+    "mood_tags": [
+      "spicy",
+      "party"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 48,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 7,
+    "image_prompt": "Crunchy Garlic Fries on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF025",
+    "name": "Korean Cooler",
+    "category": "Beverages",
+    "description": "A honey-glazed salad inspired by korean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base_liquid",
+      "flavor",
+      "sweetener"
+    ],
+    "price": 8.26,
+    "calories": 531,
+    "prep_time": "15-30 mins",
+    "dietary_tags": [
+      "nut_free"
+    ],
+    "mood_tags": [
+      "healthy",
+      "refreshing"
+    ],
+    "allergens": [],
+    "popularity_score": 93,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 4,
+    "image_prompt": "Korean Cooler on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF026",
+    "name": "Dragon Crispy Cookie",
+    "category": "Desserts",
+    "description": "A crispy bowl inspired by dragon flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "flour_or_base",
+      "sweetener",
+      "topping"
+    ],
+    "price": 11.28,
+    "calories": 924,
+    "prep_time": "10 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "light",
+      "healthy"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 85,
+    "chef_special": true,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Dragon Crispy Cookie on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF027",
+    "name": "Caramel Tangy Bowl",
+    "category": "Salads & Healthy Options",
+    "description": "A tangy pancake inspired by caramel flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 8.4,
+    "calories": 505,
+    "prep_time": "13-18 mins",
+    "dietary_tags": [
+      "contains_soy"
+    ],
+    "mood_tags": [
+      "sweet",
+      "brunch"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 89,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Caramel Tangy Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF028",
+    "name": "Mango Fusion Pancake Stack",
+    "category": "Breakfast",
+    "description": "A fusion wings inspired by mango flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 8.82,
+    "calories": 431,
+    "prep_time": "14-16 mins",
+    "dietary_tags": [
+      "low_carb"
+    ],
+    "mood_tags": [
+      "party",
+      "adventurous"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 82,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 6,
+    "image_prompt": "Mango Fusion Pancake Stack on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF029",
+    "name": "Zesty Truffle Wrap",
+    "category": "Limited Time Specials",
+    "description": "A zesty wrap inspired by truffle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 6.67,
+    "calories": 684,
+    "prep_time": "9 mins",
+    "dietary_tags": [
+      "high_protein"
+    ],
+    "mood_tags": [
+      "refreshing",
+      "light"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 81,
+    "chef_special": false,
+    "limited_time": true,
+    "spice_level": 9,
+    "image_prompt": "Zesty Truffle Wrap on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF030",
+    "name": "Classic Tandoori Cookie",
+    "category": "Burgers",
+    "description": "A classic cookie inspired by tandoori flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 6.6,
+    "calories": 350,
+    "prep_time": "9 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "healthy",
+      "spicy"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 60,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 0,
+    "image_prompt": "Classic Tandoori Cookie on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF031",
+    "name": "Caramel Savory Pizza",
+    "category": "Pizza",
+    "description": "A savory bagel inspired by caramel flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "dough",
+      "cheese",
+      "sauce",
+      "toppings"
+    ],
+    "price": 12.45,
+    "calories": 1168,
+    "prep_time": "12 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "indulgent",
+      "sweet"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 58,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Caramel Savory Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF032",
+    "name": "Honey-Glazed Maple Wings",
+    "category": "Fried Chicken",
+    "description": "A honey-glazed bagel inspired by maple flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 3.97,
+    "calories": 1084,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "nut_free"
+    ],
+    "mood_tags": [
+      "spicy",
+      "party"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 42,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Honey-Glazed Maple Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF033",
+    "name": "Mango Smoky Tacos",
+    "category": "Tacos & Wraps",
+    "description": "A smoky fries inspired by mango flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 9.7,
+    "calories": 156,
+    "prep_time": "8 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "healthy",
+      "brunch"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 58,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Mango Smoky Tacos on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF034",
+    "name": "Sweet Garlic Salad",
+    "category": "Sides & Appetizers",
+    "description": "A sweet salad inspired by garlic flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 5.53,
+    "calories": 204,
+    "prep_time": "10 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "comfort",
+      "light"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 41,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 2,
+    "image_prompt": "Sweet Garlic Salad on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF035",
+    "name": "Caramel Cooler",
+    "category": "Beverages",
+    "description": "A spicy cookie inspired by caramel flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base_liquid",
+      "flavor",
+      "sweetener"
+    ],
+    "price": 10.68,
+    "calories": 185,
+    "prep_time": "10 mins",
+    "dietary_tags": [
+      "low_carb"
+    ],
+    "mood_tags": [
+      "spicy",
+      "comfort"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 42,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Caramel Cooler on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF036",
+    "name": "Citrus Cheesy Cookie",
+    "category": "Desserts",
+    "description": "A cheesy bowl inspired by citrus flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "flour_or_base",
+      "sweetener",
+      "topping"
+    ],
+    "price": 7.38,
+    "calories": 709,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "vegan"
+    ],
+    "mood_tags": [
+      "sweet",
+      "spicy"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 83,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 5,
+    "image_prompt": "Citrus Cheesy Cookie on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF037",
+    "name": "Truffle Crunchy Bowl",
+    "category": "Salads & Healthy Options",
+    "description": "A crunchy wrap inspired by truffle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 5.37,
+    "calories": 221,
+    "prep_time": "8 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "sweet",
+      "spicy"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 54,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 1,
+    "image_prompt": "Truffle Crunchy Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF038",
+    "name": "Citrus Smoky Pancake Stack",
+    "category": "Breakfast",
+    "description": "A smoky donut inspired by citrus flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 4.22,
+    "calories": 782,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "vegan"
+    ],
+    "mood_tags": [
+      "spicy",
+      "indulgent"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 53,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 2,
+    "image_prompt": "Citrus Smoky Pancake Stack on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF039",
+    "name": "Crunchy Garlic Salad",
+    "category": "Limited Time Specials",
+    "description": "A crunchy salad inspired by garlic flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 4.69,
+    "calories": 175,
+    "prep_time": "7-26 mins",
+    "dietary_tags": [
+      "contains_soy"
+    ],
+    "mood_tags": [
+      "spicy",
+      "party"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 52,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Crunchy Garlic Salad on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF040",
+    "name": "Cheesy BBQ Bowl",
+    "category": "Burgers",
+    "description": "A cheesy bowl inspired by bbq flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 14.07,
+    "calories": 589,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "gluten_free"
+    ],
+    "mood_tags": [
+      "indulgent",
+      "light"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 40,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 8,
+    "image_prompt": "Cheesy BBQ Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF041",
+    "name": "Garlic Savory Pizza",
+    "category": "Pizza",
+    "description": "A savory wings inspired by garlic flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "dough",
+      "cheese",
+      "sauce",
+      "toppings"
+    ],
+    "price": 5.68,
+    "calories": 729,
+    "prep_time": "6-28 mins",
+    "dietary_tags": [
+      "gluten_free"
+    ],
+    "mood_tags": [
+      "light",
+      "indulgent"
+    ],
+    "allergens": [],
+    "popularity_score": 84,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 7,
+    "image_prompt": "Garlic Savory Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF042",
+    "name": "Crunchy Peri-Peri Wings",
+    "category": "Fried Chicken",
+    "description": "A crunchy cookie inspired by peri-peri flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 4.27,
+    "calories": 464,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "contains_soy"
+    ],
+    "mood_tags": [
+      "comfort",
+      "sweet"
+    ],
+    "allergens": [],
+    "popularity_score": 54,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 4,
+    "image_prompt": "Crunchy Peri-Peri Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF043",
+    "name": "Truffle Sweet Tacos",
+    "category": "Tacos & Wraps",
+    "description": "A sweet fries inspired by truffle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 8.46,
+    "calories": 322,
+    "prep_time": "10-21 mins",
+    "dietary_tags": [
+      "nut_free"
+    ],
+    "mood_tags": [
+      "light",
+      "party"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 85,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 2,
+    "image_prompt": "Truffle Sweet Tacos on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF044",
+    "name": "Fusion BBQ Shake",
+    "category": "Sides & Appetizers",
+    "description": "A fusion shake inspired by bbq flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 15.6,
+    "calories": 930,
+    "prep_time": "10 mins",
+    "dietary_tags": [
+      "vegan"
+    ],
+    "mood_tags": [
+      "healthy",
+      "brunch"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 54,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Fusion BBQ Shake on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF045",
+    "name": "Chipotle Classic Shake",
+    "category": "Beverages",
+    "description": "A classic salad inspired by chipotle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base_liquid",
+      "flavor",
+      "sweetener"
+    ],
+    "price": 7.91,
+    "calories": 396,
+    "prep_time": "12 mins",
+    "dietary_tags": [
+      "contains_soy"
+    ],
+    "mood_tags": [
+      "adventurous",
+      "light"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 76,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 4,
+    "image_prompt": "Chipotle Classic Shake on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF046",
+    "name": "Dragon Smoky Donut",
+    "category": "Desserts",
+    "description": "A smoky shake inspired by dragon flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "flour_or_base",
+      "sweetener",
+      "topping"
+    ],
+    "price": 17.01,
+    "calories": 462,
+    "prep_time": "11 mins",
+    "dietary_tags": [
+      "vegan"
+    ],
+    "mood_tags": [
+      "indulgent",
+      "healthy"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 67,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 5,
+    "image_prompt": "Dragon Smoky Donut on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF047",
+    "name": "Peri-Peri Zesty Bowl",
+    "category": "Salads & Healthy Options",
+    "description": "A zesty bowl inspired by peri-peri flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 13.32,
+    "calories": 1198,
+    "prep_time": "11 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "sweet",
+      "light"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 98,
+    "chef_special": true,
+    "limited_time": false,
+    "spice_level": 1,
+    "image_prompt": "Peri-Peri Zesty Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF048",
+    "name": "Dragon Fusion Pancake Stack",
+    "category": "Breakfast",
+    "description": "A fusion pancake inspired by dragon flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 17.25,
+    "calories": 821,
+    "prep_time": "12 mins",
+    "dietary_tags": [
+      "high_protein"
+    ],
+    "mood_tags": [
+      "refreshing",
+      "healthy"
+    ],
+    "allergens": [],
+    "popularity_score": 78,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 6,
+    "image_prompt": "Dragon Fusion Pancake Stack on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF049",
+    "name": "Smoky Maple Wings",
+    "category": "Limited Time Specials",
+    "description": "A smoky wings inspired by maple flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 4.07,
+    "calories": 978,
+    "prep_time": "7 mins",
+    "dietary_tags": [
+      "contains_soy"
+    ],
+    "mood_tags": [
+      "light",
+      "adventurous"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 87,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 2,
+    "image_prompt": "Smoky Maple Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF050",
+    "name": "Savory Caramel Salad",
+    "category": "Burgers",
+    "description": "A savory salad inspired by caramel flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 9.08,
+    "calories": 248,
+    "prep_time": "12-29 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "light",
+      "comfort"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 55,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 0,
+    "image_prompt": "Savory Caramel Salad on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF051",
+    "name": "Mango Buttery Pizza",
+    "category": "Pizza",
+    "description": "A buttery shake inspired by mango flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "dough",
+      "cheese",
+      "sauce",
+      "toppings"
+    ],
+    "price": 15.1,
+    "calories": 937,
+    "prep_time": "12 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "refreshing",
+      "light"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 97,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 6,
+    "image_prompt": "Mango Buttery Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF052",
+    "name": "Velvety Korean Wings",
+    "category": "Fried Chicken",
+    "description": "A velvety burger inspired by korean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 8.26,
+    "calories": 243,
+    "prep_time": "8 mins",
+    "dietary_tags": [
+      "contains_soy"
+    ],
+    "mood_tags": [
+      "healthy",
+      "comfort"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 76,
+    "chef_special": false,
+    "limited_time": true,
+    "spice_level": 2,
+    "image_prompt": "Velvety Korean Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF053",
+    "name": "Mediterranean Honey-Glazed Tacos",
+    "category": "Tacos & Wraps",
+    "description": "A honey-glazed salad inspired by mediterranean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 13.04,
+    "calories": 865,
+    "prep_time": "10 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "sweet",
+      "indulgent"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 97,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Mediterranean Honey-Glazed Tacos on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF054",
+    "name": "Herby Korean Bowl",
+    "category": "Sides & Appetizers",
+    "description": "A herby bowl inspired by korean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 16.4,
+    "calories": 321,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "nut_free"
+    ],
+    "mood_tags": [
+      "refreshing",
+      "spicy"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 88,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 4,
+    "image_prompt": "Herby Korean Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF055",
+    "name": "Peri-Peri Cooler",
+    "category": "Beverages",
+    "description": "A zesty pizza inspired by peri-peri flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base_liquid",
+      "flavor",
+      "sweetener"
+    ],
+    "price": 15.19,
+    "calories": 402,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "refreshing",
+      "sweet"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 94,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Peri-Peri Cooler on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF056",
+    "name": "Mediterranean Tangy Donut",
+    "category": "Desserts",
+    "description": "A tangy bowl inspired by mediterranean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "flour_or_base",
+      "sweetener",
+      "topping"
+    ],
+    "price": 10.86,
+    "calories": 144,
+    "prep_time": "11 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "brunch",
+      "indulgent"
+    ],
+    "allergens": [],
+    "popularity_score": 55,
+    "chef_special": true,
+    "limited_time": false,
+    "spice_level": 7,
+    "image_prompt": "Mediterranean Tangy Donut on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF057",
+    "name": "Mediterranean Crunchy Bowl",
+    "category": "Salads & Healthy Options",
+    "description": "A crunchy tacos inspired by mediterranean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 14.36,
+    "calories": 679,
+    "prep_time": "8 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "sweet",
+      "brunch"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 61,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Mediterranean Crunchy Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF058",
+    "name": "Citrus Sweet Pancake Stack",
+    "category": "Breakfast",
+    "description": "A sweet cookie inspired by citrus flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 12.02,
+    "calories": 770,
+    "prep_time": "8 mins",
+    "dietary_tags": [
+      "gluten_free"
+    ],
+    "mood_tags": [
+      "indulgent",
+      "healthy"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 71,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 0,
+    "image_prompt": "Citrus Sweet Pancake Stack on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF059",
+    "name": "Velvety Truffle Fries",
+    "category": "Limited Time Specials",
+    "description": "A velvety fries inspired by truffle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 7.46,
+    "calories": 900,
+    "prep_time": "9 mins",
+    "dietary_tags": [
+      "nut_free"
+    ],
+    "mood_tags": [
+      "spicy",
+      "indulgent"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 67,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Velvety Truffle Fries on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF060",
+    "name": "Buttery BBQ Burger",
+    "category": "Burgers",
+    "description": "A buttery burger inspired by bbq flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 13.96,
+    "calories": 797,
+    "prep_time": "9 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "light",
+      "refreshing"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 83,
+    "chef_special": true,
+    "limited_time": false,
+    "spice_level": 1,
+    "image_prompt": "Buttery BBQ Burger on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF061",
+    "name": "Garlic Fusion Pizza",
+    "category": "Pizza",
+    "description": "A fusion burger inspired by garlic flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "dough",
+      "cheese",
+      "sauce",
+      "toppings"
+    ],
+    "price": 15.21,
+    "calories": 304,
+    "prep_time": "7 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "indulgent",
+      "comfort"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 41,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 4,
+    "image_prompt": "Garlic Fusion Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF062",
+    "name": "Spicy Tandoori Wings",
+    "category": "Fried Chicken",
+    "description": "A spicy burger inspired by tandoori flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 10.82,
+    "calories": 456,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "sweet",
+      "brunch"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 83,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Spicy Tandoori Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF063",
+    "name": "Korean Classic Tacos",
+    "category": "Tacos & Wraps",
+    "description": "A classic donut inspired by korean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 5.4,
+    "calories": 974,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "gluten_free"
+    ],
+    "mood_tags": [
+      "brunch",
+      "indulgent"
+    ],
+    "allergens": [],
+    "popularity_score": 59,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Korean Classic Tacos on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF064",
+    "name": "Herby Garlic Pancake",
+    "category": "Sides & Appetizers",
+    "description": "A herby pancake inspired by garlic flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 5.97,
+    "calories": 317,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "sweet",
+      "indulgent"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 75,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 8,
+    "image_prompt": "Herby Garlic Pancake on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF065",
+    "name": "Garlic Savory Shake",
+    "category": "Beverages",
+    "description": "A savory wrap inspired by garlic flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base_liquid",
+      "flavor",
+      "sweetener"
+    ],
+    "price": 13.93,
+    "calories": 632,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "gluten_free"
+    ],
+    "mood_tags": [
+      "spicy",
+      "light"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 71,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Garlic Savory Shake on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF066",
+    "name": "Truffle Buttery Brownie",
+    "category": "Desserts",
+    "description": "A buttery wrap inspired by truffle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "flour_or_base",
+      "sweetener",
+      "topping"
+    ],
+    "price": 9.41,
+    "calories": 675,
+    "prep_time": "11-26 mins",
+    "dietary_tags": [
+      "nut_free"
+    ],
+    "mood_tags": [
+      "brunch",
+      "healthy"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 95,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 7,
+    "image_prompt": "Truffle Buttery Brownie on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF067",
+    "name": "Tandoori Herby Bowl",
+    "category": "Salads & Healthy Options",
+    "description": "A herby wrap inspired by tandoori flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 16.43,
+    "calories": 1186,
+    "prep_time": "10 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "refreshing",
+      "spicy"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 51,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Tandoori Herby Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF068",
+    "name": "Jalape\u00f1o Classic Pancake Stack",
+    "category": "Breakfast",
+    "description": "A classic wings inspired by jalape\u00f1o flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 11.0,
+    "calories": 479,
+    "prep_time": "7 mins",
+    "dietary_tags": [
+      "vegan"
+    ],
+    "mood_tags": [
+      "comfort",
+      "spicy"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 63,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 2,
+    "image_prompt": "Jalape\u00f1o Classic Pancake Stack on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF069",
+    "name": "Tangy Korean Wings",
+    "category": "Limited Time Specials",
+    "description": "A tangy wings inspired by korean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 12.53,
+    "calories": 981,
+    "prep_time": "10 mins",
+    "dietary_tags": [
+      "gluten_free"
+    ],
+    "mood_tags": [
+      "comfort",
+      "spicy"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 72,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 2,
+    "image_prompt": "Tangy Korean Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF070",
+    "name": "Tangy Peri-Peri Pancake",
+    "category": "Burgers",
+    "description": "A tangy pancake inspired by peri-peri flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 17.84,
+    "calories": 836,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "spicy",
+      "refreshing"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 97,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 5,
+    "image_prompt": "Tangy Peri-Peri Pancake on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF071",
+    "name": "BBQ Fusion Pizza",
+    "category": "Pizza",
+    "description": "A fusion bagel inspired by bbq flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "dough",
+      "cheese",
+      "sauce",
+      "toppings"
+    ],
+    "price": 16.89,
+    "calories": 1005,
+    "prep_time": "8 mins",
+    "dietary_tags": [
+      "low_carb"
+    ],
+    "mood_tags": [
+      "refreshing",
+      "spicy"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 81,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 8,
+    "image_prompt": "BBQ Fusion Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF072",
+    "name": "Fusion Truffle Wings",
+    "category": "Fried Chicken",
+    "description": "A fusion bowl inspired by truffle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 6.48,
+    "calories": 360,
+    "prep_time": "6-24 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "comfort",
+      "spicy"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 61,
+    "chef_special": false,
+    "limited_time": true,
+    "spice_level": 1,
+    "image_prompt": "Fusion Truffle Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF073",
+    "name": "Mango Fusion Tacos",
+    "category": "Tacos & Wraps",
+    "description": "A fusion bowl inspired by mango flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 6.17,
+    "calories": 240,
+    "prep_time": "9 mins",
+    "dietary_tags": [
+      "nut_free"
+    ],
+    "mood_tags": [
+      "refreshing",
+      "sweet"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 57,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Mango Fusion Tacos on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF074",
+    "name": "Crispy Tandoori Pizza",
+    "category": "Sides & Appetizers",
+    "description": "A crispy pizza inspired by tandoori flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 11.23,
+    "calories": 1053,
+    "prep_time": "14-16 mins",
+    "dietary_tags": [
+      "low_carb"
+    ],
+    "mood_tags": [
+      "healthy",
+      "party"
+    ],
+    "allergens": [],
+    "popularity_score": 97,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 6,
+    "image_prompt": "Crispy Tandoori Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF075",
+    "name": "Citrus Cooler",
+    "category": "Beverages",
+    "description": "A crunchy bagel inspired by citrus flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base_liquid",
+      "flavor",
+      "sweetener"
+    ],
+    "price": 16.68,
+    "calories": 213,
+    "prep_time": "7 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "spicy",
+      "adventurous"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 78,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Citrus Cooler on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF076",
+    "name": "Caramel Sweet Brownie",
+    "category": "Desserts",
+    "description": "A sweet wrap inspired by caramel flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "flour_or_base",
+      "sweetener",
+      "topping"
+    ],
+    "price": 5.46,
+    "calories": 259,
+    "prep_time": "10 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "comfort",
+      "adventurous"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 71,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 8,
+    "image_prompt": "Caramel Sweet Brownie on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF077",
+    "name": "Mango Savory Bowl",
+    "category": "Salads & Healthy Options",
+    "description": "A savory cookie inspired by mango flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 6.64,
+    "calories": 685,
+    "prep_time": "7 mins",
+    "dietary_tags": [
+      "high_protein"
+    ],
+    "mood_tags": [
+      "indulgent",
+      "spicy"
+    ],
+    "allergens": [],
+    "popularity_score": 78,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 0,
+    "image_prompt": "Mango Savory Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF078",
+    "name": "Mango Crunchy Pancake Stack",
+    "category": "Breakfast",
+    "description": "A crunchy pizza inspired by mango flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 5.05,
+    "calories": 465,
+    "prep_time": "6-25 mins",
+    "dietary_tags": [
+      "vegan"
+    ],
+    "mood_tags": [
+      "brunch",
+      "healthy"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 58,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 7,
+    "image_prompt": "Mango Crunchy Pancake Stack on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF079",
+    "name": "Fusion Mediterranean Salad",
+    "category": "Limited Time Specials",
+    "description": "A fusion salad inspired by mediterranean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 7.77,
+    "calories": 267,
+    "prep_time": "14-25 mins",
+    "dietary_tags": [
+      "contains_soy"
+    ],
+    "mood_tags": [
+      "adventurous",
+      "brunch"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 49,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Fusion Mediterranean Salad on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF080",
+    "name": "Cheesy Dragon Salad",
+    "category": "Burgers",
+    "description": "A cheesy salad inspired by dragon flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 16.59,
+    "calories": 689,
+    "prep_time": "8 mins",
+    "dietary_tags": [
+      "vegan"
+    ],
+    "mood_tags": [
+      "brunch",
+      "spicy"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 62,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 0,
+    "image_prompt": "Cheesy Dragon Salad on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF081",
+    "name": "BBQ Zesty Pizza",
+    "category": "Pizza",
+    "description": "A zesty pancake inspired by bbq flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "dough",
+      "cheese",
+      "sauce",
+      "toppings"
+    ],
+    "price": 4.52,
+    "calories": 376,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "vegan"
+    ],
+    "mood_tags": [
+      "spicy",
+      "light"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 66,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 4,
+    "image_prompt": "BBQ Zesty Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF082",
+    "name": "Velvety Tandoori Wings",
+    "category": "Fried Chicken",
+    "description": "A velvety donut inspired by tandoori flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 15.04,
+    "calories": 748,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "comfort",
+      "healthy"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 67,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 8,
+    "image_prompt": "Velvety Tandoori Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF083",
+    "name": "Caramel Tangy Tacos",
+    "category": "Tacos & Wraps",
+    "description": "A tangy tacos inspired by caramel flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 12.33,
+    "calories": 427,
+    "prep_time": "7 mins",
+    "dietary_tags": [
+      "nut_free"
+    ],
+    "mood_tags": [
+      "spicy",
+      "indulgent"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 40,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Caramel Tangy Tacos on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF084",
+    "name": "Classic Mango Shake",
+    "category": "Sides & Appetizers",
+    "description": "A classic shake inspired by mango flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 13.22,
+    "calories": 320,
+    "prep_time": "11-25 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "sweet",
+      "adventurous"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 79,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Classic Mango Shake on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF085",
+    "name": "Tandoori Crunchy Shake",
+    "category": "Beverages",
+    "description": "A crunchy tacos inspired by tandoori flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base_liquid",
+      "flavor",
+      "sweetener"
+    ],
+    "price": 16.01,
+    "calories": 742,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "nut_free"
+    ],
+    "mood_tags": [
+      "brunch",
+      "light"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 43,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 0,
+    "image_prompt": "Tandoori Crunchy Shake on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF086",
+    "name": "Jalape\u00f1o Zesty Sundae",
+    "category": "Desserts",
+    "description": "A zesty burger inspired by jalape\u00f1o flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "flour_or_base",
+      "sweetener",
+      "topping"
+    ],
+    "price": 9.5,
+    "calories": 231,
+    "prep_time": "12 mins",
+    "dietary_tags": [
+      "contains_soy"
+    ],
+    "mood_tags": [
+      "sweet",
+      "adventurous"
+    ],
+    "allergens": [],
+    "popularity_score": 95,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 0,
+    "image_prompt": "Jalape\u00f1o Zesty Sundae on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF087",
+    "name": "Korean Fusion Bowl",
+    "category": "Salads & Healthy Options",
+    "description": "A fusion wrap inspired by korean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 10.17,
+    "calories": 300,
+    "prep_time": "11 mins",
+    "dietary_tags": [
+      "low_carb"
+    ],
+    "mood_tags": [
+      "sweet",
+      "comfort"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 55,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Korean Fusion Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF088",
+    "name": "Caramel Cheesy Pancake Stack",
+    "category": "Breakfast",
+    "description": "A cheesy wrap inspired by caramel flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 16.32,
+    "calories": 1192,
+    "prep_time": "6 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "spicy",
+      "light"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 67,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 0,
+    "image_prompt": "Caramel Cheesy Pancake Stack on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF089",
+    "name": "Honey-Glazed Truffle Pancake",
+    "category": "Limited Time Specials",
+    "description": "A honey-glazed pancake inspired by truffle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 9.23,
+    "calories": 784,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "high_protein"
+    ],
+    "mood_tags": [
+      "party",
+      "refreshing"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 79,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 7,
+    "image_prompt": "Honey-Glazed Truffle Pancake on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF090",
+    "name": "Crunchy Dragon Bowl",
+    "category": "Burgers",
+    "description": "A crunchy bowl inspired by dragon flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 4.44,
+    "calories": 156,
+    "prep_time": "14-17 mins",
+    "dietary_tags": [
+      "contains_soy"
+    ],
+    "mood_tags": [
+      "indulgent",
+      "brunch"
+    ],
+    "allergens": [],
+    "popularity_score": 95,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 2,
+    "image_prompt": "Crunchy Dragon Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF091",
+    "name": "Jalape\u00f1o Tangy Pizza",
+    "category": "Pizza",
+    "description": "A tangy burger inspired by jalape\u00f1o flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "dough",
+      "cheese",
+      "sauce",
+      "toppings"
+    ],
+    "price": 11.04,
+    "calories": 894,
+    "prep_time": "6-30 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "party",
+      "spicy"
+    ],
+    "allergens": [],
+    "popularity_score": 77,
+    "chef_special": true,
+    "limited_time": true,
+    "spice_level": 6,
+    "image_prompt": "Jalape\u00f1o Tangy Pizza on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF092",
+    "name": "Classic Korean Wings",
+    "category": "Fried Chicken",
+    "description": "A classic bagel inspired by korean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 17.09,
+    "calories": 402,
+    "prep_time": "8-20 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "adventurous",
+      "indulgent"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 57,
+    "chef_special": true,
+    "limited_time": false,
+    "spice_level": 2,
+    "image_prompt": "Classic Korean Wings on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF093",
+    "name": "BBQ Sweet Tacos",
+    "category": "Tacos & Wraps",
+    "description": "A sweet bowl inspired by bbq flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 3.73,
+    "calories": 308,
+    "prep_time": "12 mins",
+    "dietary_tags": [
+      "gluten_free"
+    ],
+    "mood_tags": [
+      "spicy",
+      "party"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 87,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "BBQ Sweet Tacos on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF094",
+    "name": "Tangy Citrus Donut",
+    "category": "Sides & Appetizers",
+    "description": "A tangy donut inspired by citrus flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 15.44,
+    "calories": 176,
+    "prep_time": "9 mins",
+    "dietary_tags": [
+      "low_carb"
+    ],
+    "mood_tags": [
+      "party",
+      "indulgent"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "popularity_score": 71,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 6,
+    "image_prompt": "Tangy Citrus Donut on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF095",
+    "name": "Chipotle Crunchy Shake",
+    "category": "Beverages",
+    "description": "A crunchy shake inspired by chipotle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base_liquid",
+      "flavor",
+      "sweetener"
+    ],
+    "price": 16.99,
+    "calories": 991,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "indulgent",
+      "party"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 42,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 10,
+    "image_prompt": "Chipotle Crunchy Shake on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF096",
+    "name": "Chipotle Cheesy Brownie",
+    "category": "Desserts",
+    "description": "A cheesy bowl inspired by chipotle flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "flour_or_base",
+      "sweetener",
+      "topping"
+    ],
+    "price": 5.06,
+    "calories": 137,
+    "prep_time": "10 mins",
+    "dietary_tags": [
+      "nut_free"
+    ],
+    "mood_tags": [
+      "refreshing",
+      "healthy"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 54,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 1,
+    "image_prompt": "Chipotle Cheesy Brownie on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF097",
+    "name": "Tandoori Crunchy Bowl",
+    "category": "Salads & Healthy Options",
+    "description": "A crunchy bagel inspired by tandoori flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "base",
+      "toppings",
+      "dressing"
+    ],
+    "price": 11.48,
+    "calories": 973,
+    "prep_time": "9 mins",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "mood_tags": [
+      "light",
+      "spicy"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 92,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 9,
+    "image_prompt": "Tandoori Crunchy Bowl on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF098",
+    "name": "Caramel Velvety Pancake Stack",
+    "category": "Breakfast",
+    "description": "A velvety bowl inspired by caramel flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 10.99,
+    "calories": 524,
+    "prep_time": "8 mins",
+    "dietary_tags": [
+      "high_protein"
+    ],
+    "mood_tags": [
+      "light",
+      "party"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "popularity_score": 83,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 6,
+    "image_prompt": "Caramel Velvety Pancake Stack on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF099",
+    "name": "Classic Citrus Donut",
+    "category": "Limited Time Specials",
+    "description": "A classic donut inspired by citrus flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 10.38,
+    "calories": 384,
+    "prep_time": "12-18 mins",
+    "dietary_tags": [
+      "contains_dairy"
+    ],
+    "mood_tags": [
+      "indulgent",
+      "adventurous"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "popularity_score": 95,
+    "chef_special": false,
+    "limited_time": false,
+    "spice_level": 3,
+    "image_prompt": "Classic Citrus Donut on a plate, appetizing fast food photography, close-up"
+  },
+  {
+    "product_id": "FF100",
+    "name": "Buttery Korean Shake",
+    "category": "Burgers",
+    "description": "A buttery shake inspired by korean flavors. A balanced blend of taste and texture, handcrafted daily.",
+    "ingredients": [
+      "protein",
+      "bun_or_wrap",
+      "sauce",
+      "veggies"
+    ],
+    "price": 14.2,
+    "calories": 951,
+    "prep_time": "5 mins",
+    "dietary_tags": [
+      "contains_gluten"
+    ],
+    "mood_tags": [
+      "healthy",
+      "refreshing"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "popularity_score": 49,
+    "chef_special": true,
+    "limited_time": true,
+    "spice_level": 5,
+    "image_prompt": "Buttery Korean Shake on a plate, appetizing fast food photography, close-up"
+  }
+]
